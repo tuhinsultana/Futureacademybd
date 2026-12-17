@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /student-portal.html
+Disallow: /teachers-portal.html
+Disallow: /staff-portal.html
+
+Sitemap: https://tuhinsultana.github.io/future-academy/sitemap.xml
